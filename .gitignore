@@ -57,3 +57,6 @@ backend/ai/Datakssv.csv
 # BFG và công cụ phụ
 bfg.jar
 
+backend/app/uploads/
+imgs/
+
